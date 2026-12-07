@@ -5,6 +5,7 @@ From sensors and ESP32 firmware to REST APIs, databases and live dashboards — 
 
 - 🎓 朝陽科技大學 航空科技研究所 碩士班；學士 資訊與通訊系（Chaoyang University of Technology）
 - 🔧 目前方向：後端工程師／物聯網工程師（Backend / IoT Engineer）
+- 🌐 作品集 Portfolio：[changyen26.github.io](https://changyen26.github.io)
 
 ## 技術 Tech
 
