@@ -3,7 +3,7 @@
 **物聯網 × 全端｜IoT × Full-stack** — 從感測器、ESP32 韌體，到 REST API、資料庫與即時儀表板，一條線自己做完。
 From sensors and ESP32 firmware to REST APIs, databases and live dashboards — end to end.
 
-- 🎓 朝陽科技大學 資訊與通訊系（Chaoyang University of Technology, Information & Communication Engineering）
+- 🎓 朝陽科技大學 航空科技研究所 碩士班；學士 資訊與通訊系（Chaoyang University of Technology）
 - 🔧 目前方向：後端工程師／物聯網工程師（Backend / IoT Engineer）
 
 ## 技術 Tech
@@ -29,5 +29,8 @@ ESP32 雙軸追日（光敏電阻＋伺服）、風機／太陽能電壓電流�
 ### 🏢 公司系統（不公開原始碼）
 共同開發宗教平台（信眾網站、廟方後台、平台後台，1,500+ 支 API）與公司內部 ERP；負責架構、測試、部署維運、資安測試與備份還原演練。
 
-### 🏅 學校專題
-壓電複合材料感測器（飛機表面鳥擊偵測，2 人合作）— 2024 IIIC 金牌、ITEX 銀牌、台灣創新技術博覽會銀牌、綠點子銅牌。
+### 🏅 研究與獲獎
+- 5 面國際發明金牌（IIIC 2023／2024／2025、ITEX 2026 ×2），國內外競賽共 23 項獎項
+- 4 項新型專利獲證（M655946、M656262、M657451、M681540），2 項發明專利申請中
+- 6 篇研討會論文，含 iCAST 2025（IEEE）〈Solar-Powered Smart Agricultural Sensing Node System with Cloud-Based Visualization〉
+- 2025 國際傑出發明家創新發明菁英獎，2026 年獲總統接見表揚
