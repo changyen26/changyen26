@@ -22,6 +22,9 @@ From sensors and ESP32 firmware to REST APIs, databases and live dashboards — 
 ESP32 雙軸追日（光敏電阻＋伺服）、風機／太陽能電壓電流量測 → HTTPS 上傳 Flask API → SSE 即時推到 React 儀表板。
 負責整套資訊系統（外型由工設團隊設計）。含安全修補、pytest 測試、Docker 部署。
 
+### 🩺 [smart-medical-iot-monitor](https://github.com/changyen26/smart-medical-iot-monitor) — 智慧醫療 IoT 監測系統
+RFID 刷卡辨識身分、量測生理參數上傳雲端，規則式專家系統（19 條規則）即時產生警報；病患／醫生分權限的 React 儀表板，附瀏覽器 IoT 模擬器與 pytest 測試。
+
 ### ⚡ [backend-framework-benchmark](https://github.com/changyen26/backend-framework-benchmark) — 同一支 API，三種框架實測
 把真實產品的列表 API 用 Flask、FastAPI、Fastify 各寫一份壓測（假資料可重現）。
 結論：Fastify 單筆查詢快約 12 倍但記憶體約 6 倍；FastAPI 預設寫法列表反而比 Flask 慢，改一行回應方式快 50%。
